@@ -1,6 +1,6 @@
 
 
-# 📊 AmbitionBox Company Insights Project
+# 📊 AmbitionBox 
 
 ## 🚀 Project Overview
 
