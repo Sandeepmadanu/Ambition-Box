@@ -143,6 +143,7 @@ This project demonstrates a complete data analytics pipeline from **data extract
 ## 👨‍💻 Author
 
 **Bala Sandeep Kumar Madanu**
+
 Data Analyst Enthusiast
 
 ---
@@ -159,6 +160,8 @@ Data Analyst Enthusiast
 ## 📌 If you like this project
 
 ⭐ Star the repository
+
 🍴 Fork it
+
 🚀 Share it
 
