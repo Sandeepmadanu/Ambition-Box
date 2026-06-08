@@ -140,14 +140,6 @@ This project demonstrates a complete data analytics pipeline from **data extract
 
 ---
 
-## 👨‍💻 Author
-
-**Bala Sandeep Kumar Madanu**
-
-Data Analyst Enthusiast
-
----
-
 ## ⭐ Future Improvements
 
 * Add machine learning model for salary prediction
@@ -156,6 +148,16 @@ Data Analyst Enthusiast
 * Deploy full dashboard on cloud
 
 ---
+
+## 👨‍💻 Author
+
+**Bala Sandeep Kumar Madanu**
+
+Data Analyst Enthusiast
+
+---
+
+
 
 ## 📌 If you like this project
 
